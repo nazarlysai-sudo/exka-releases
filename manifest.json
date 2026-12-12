@@ -11,6 +11,7 @@
   },
   "crimsonX": {
     "version": "1.0.0",
-    "url": "https://github.com/nazarlysai-sudo/exka-releases/raw/main/launcher/Crimson-X.exe"
+    "url": "https://github.com/nazarlysai-sudo/exka-releases/raw/main/launcher/Crimson-X-Windows.zip",
+    "kind": "tauri-zip"
   }
 }
