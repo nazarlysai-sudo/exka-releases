@@ -10,8 +10,8 @@
     "url": "https://github.com/nazarlysai-sudo/exka-releases/raw/main/launcher/ExKa-ManuaL.exe"
   },
   "crimsonX": {
-    "version": "1.0.2",
+    "version": "1.0.3",
     "url": "https://github.com/nazarlysai-sudo/exka-releases/raw/main/launcher/Crimson-X.exe",
-    "kind": "onefile"
+    "kind": "msvc"
   }
 }
