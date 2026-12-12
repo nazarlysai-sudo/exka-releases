@@ -1,9 +1,9 @@
 {
   "mod": {
-    "version": "1.4.0",
+    "version": "1.4.1",
     "file": "exka.jar",
     "url": "https://raw.githubusercontent.com/nazarlysai-sudo/exka-releases/main/mod/exka.jar",
-    "sha512": "13374be5ac92ff45e54ed4db593680db25c394f02ef37fad20bfc40f7eba6fc04fc7f5e660880e7c7d491e5ffa2f8d00130aa0dfac3777fbf2ddd15a6a17979f"
+    "sha512": "dc4f85ed7a704eccbd68fac0173e43478cabb4928615a2f7d2679acaabf17e1a454f238c4ab1c9f1c215c879d214de35282a181b4dbc526ad4f48bb3daa591d4"
   },
   "launcher": {
     "version": "1.3.0",
