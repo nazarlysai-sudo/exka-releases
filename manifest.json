@@ -3,7 +3,7 @@
     "version": "1.5.0",
     "file": "exka.jar",
     "url": "https://raw.githubusercontent.com/nazarlysai-sudo/exka-releases/main/mod/exka.jar",
-    "sha512": "b185373ae6c701c90f25e0901d779106ea81d9f46ab91dce254a271e11e20f49e4aba064b95b8097c96c29a14418731a6f9468e89ee5201e71b997304e251846"
+    "sha512": "f7e423cdaf63e0f4eae35de56f93bf5c944fb5c19978d19cbfc4747eb1eca3f5d4271682db899e0441893c03f712d729e81e61374b52601ca2b0458e3d1dd721"
   },
   "launcher": {
     "version": "1.3.0",
