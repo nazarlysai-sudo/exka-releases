@@ -1,4 +1,16 @@
 {
-  "mod": { "version": "1.3.0", "file": "exka.jar", "url": "https://raw.githubusercontent.com/nazarlysai-sudo/exka-releases/main/mod/exka.jar", "sha512": "b4e3b9087508b50d7c0d861974b93f84a182f74a363eace272a12658a55706ee883754f8ed95e2030a53fd5a0904d43b92013f5c940b16fb84e571fbdef3aa0f" },
-  "launcher": { "version": "1.3.0", "url": "https://github.com/nazarlysai-sudo/exka-releases/raw/main/launcher/ExKa-ManuaL.exe" }
+  "mod": {
+    "version": "1.3.1",
+    "file": "exka.jar",
+    "url": "https://raw.githubusercontent.com/nazarlysai-sudo/exka-releases/main/mod/exka.jar",
+    "sha512": "a8c565218b61ca039426ad38d68a70c57428f0fb0fed5930666db46769ef44717ce9f47bb7ddabdaeb62a870d1232444a48d7a3b64f19cd18663561a757f0688"
+  },
+  "launcher": {
+    "version": "1.3.0",
+    "url": "https://github.com/nazarlysai-sudo/exka-releases/raw/main/launcher/ExKa-ManuaL.exe"
+  },
+  "exkaLauncher": {
+    "version": "1.0.0",
+    "url": "https://github.com/nazarlysai-sudo/exka-releases/raw/main/launcher/ExKa-Launcher.exe"
+  }
 }
