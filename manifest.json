@@ -1,16 +1,16 @@
 {
   "mod": {
-    "version": "1.3.1",
+    "version": "1.3.2",
     "file": "exka.jar",
     "url": "https://raw.githubusercontent.com/nazarlysai-sudo/exka-releases/main/mod/exka.jar",
-    "sha512": "a8c565218b61ca039426ad38d68a70c57428f0fb0fed5930666db46769ef44717ce9f47bb7ddabdaeb62a870d1232444a48d7a3b64f19cd18663561a757f0688"
+    "sha512": "ed811720ee783be893536a3896f548eb6fc9abc2301aa4444c4ecf14c9bef310dc4a33c4ef30b7987c32aace3d83862ff5062bb779b4cf51b72d3c86cd48d7f0"
   },
   "launcher": {
     "version": "1.3.0",
     "url": "https://github.com/nazarlysai-sudo/exka-releases/raw/main/launcher/ExKa-ManuaL.exe"
   },
-  "exkaLauncher": {
+  "crimsonX": {
     "version": "1.0.0",
-    "url": "https://github.com/nazarlysai-sudo/exka-releases/raw/main/launcher/ExKa-Launcher.exe"
+    "url": "https://github.com/nazarlysai-sudo/exka-releases/raw/main/launcher/Crimson-X.exe"
   }
 }
