@@ -1,9 +1,9 @@
 {
   "mod": {
-    "version": "1.7.3",
+    "version": "1.7.4",
     "file": "crimson-x.jar",
     "url": "https://raw.githubusercontent.com/nazarlysai-sudo/exka-releases/main/mod/crimson-x.jar",
-    "sha512": "3bdb8b8548bbbf5a3ed1aa0a90d02747023be509f1865582440c56a23006f113b557efe348e64cfbd79f6021f4df723c1a7198ff6198027c29bfb965f9857a53"
+    "sha512": "7cff91ef0c7878696d27b9f21d21bd80785d14adacd28b60bac54c246bbd3929ae97d67b42cb5ab3e29d8892c89405ea758f83b6f64cd171a5cf107bb90ca957"
   },
   "launcher": {
     "version": "1.3.0",
