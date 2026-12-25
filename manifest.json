@@ -1,19 +1,19 @@
 {
   "mod": {
-    "version": "1.7.4",
+    "version": "1.8.0",
     "file": "crimson-x.jar",
     "url": "https://raw.githubusercontent.com/nazarlysai-sudo/exka-releases/main/mod/crimson-x.jar",
-    "sha512": "7cff91ef0c7878696d27b9f21d21bd80785d14adacd28b60bac54c246bbd3929ae97d67b42cb5ab3e29d8892c89405ea758f83b6f64cd171a5cf107bb90ca957"
+    "sha512": "ac30ca7a300e1f01e6508fe4918831f8bba80962141a2c02be27045903731ff3e974f6865df9e96f5814109ef0675c270b845aeb50975532e9c21c9e0d892556"
   },
   "launcher": {
     "version": "1.3.0",
     "url": "https://github.com/nazarlysai-sudo/exka-releases/raw/main/launcher/ExKa-ManuaL.exe"
   },
   "crimsonX": {
-    "version": "1.0.5",
+    "version": "1.0.6",
     "url": "https://github.com/nazarlysai-sudo/exka-releases/raw/main/launcher/Crimson-X.exe",
     "kind": "msvc",
-    "sha512": "e4352bce263541df582a0515cc99f4e351fecec5adefb51aeec15ab1c5a073ccd962dd373cb8b93a55bdaf8047c45bc46e118d6f319a2bf9d2227ab4dd227fe3",
+    "sha512": "66c30ca49b89e6cc880eeafc9c2e4e98fc87184368f5199300db2de23c5f0171f9e507368679304fb085669285046f3ffbd88117391320ea8858006becc07ce5",
     "replaces": [
       "4edd85d080cb7397c35be76ea036964799877f441555cf1bd1d8ef8a265fb2bf4b73d874c453d21cd03e26d4f64934d6769e6ef18374da844cd8e837bfe2c71e",
       "533a4e831fff220512ad4762e3abb51cf32430d251c51b1c9d106896545572249f19951d0e0ec0bb57c4742dfa2cd31d1f3a00545d280d61c22bc83d820b381e",
@@ -23,7 +23,8 @@
       "889cbc37e91aad82eb50d2ad96abf9d43cae3091bc7f664a3cc315933d257a46e3af4a40c3b915ce456ffeccecef6454dcca338c2b91234c128ca445895e4cab",
       "b132465a490a4593e6aba68096bc582a6a6026ba0e4ef9fd6a1081f0f8a174115fdebbf8ca4888a3e00171e34a5cc6beb617a6e268dedb2de41ee2d71d168770",
       "b17c2c46d966e8d07d8afbdd0fdcde37b8a99f08aa76cf5fcd9439a0cac1c217c7d9ab49bf909a95f4fc4f5546aeeb08b49d048390e0d19c2b3eb275f243c618",
-      "b60cc4c281c82daafd244b923b6cb0858d6e0f7709f988f51a6d1eff0dcd1704046cd592d2ba0b2fffe3c8afac7a4b2300ba78e4e57ce83ea7eb1b95f01310f2"
+      "b60cc4c281c82daafd244b923b6cb0858d6e0f7709f988f51a6d1eff0dcd1704046cd592d2ba0b2fffe3c8afac7a4b2300ba78e4e57ce83ea7eb1b95f01310f2",
+      "e4352bce263541df582a0515cc99f4e351fecec5adefb51aeec15ab1c5a073ccd962dd373cb8b93a55bdaf8047c45bc46e118d6f319a2bf9d2227ab4dd227fe3"
     ]
   }
 }
